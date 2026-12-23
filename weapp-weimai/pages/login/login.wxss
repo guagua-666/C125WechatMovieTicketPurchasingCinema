@@ -1,0 +1,21 @@
+.login-page {
+  padding: 40rpx;
+}
+
+.input-group {
+  margin-bottom: 25rpx;
+}
+
+input {
+  padding: 15rpx;
+  border: 1rpx solid #ccc;
+  border-radius: 10rpx;
+}
+
+.login-button {
+  padding: 5rpx;
+  background-color: rgb(22, 177, 22);
+  color: white;
+  border: none;
+  border-radius: 10rpx;
+}

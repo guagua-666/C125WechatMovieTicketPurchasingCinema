@@ -1,0 +1,28 @@
+<view class="container">{{}}
+  <view wx:if="{{!itemsShow || itemsShow.length == 0}}">
+  <view class='section'>
+    <text>暂无想看电影，快去添加吧！</text>
+  </view>
+  </view>
+  <view wx:else>
+    <block wx:for-items="{{itemsShow}}" wx:key="id">
+      <navigator url='../subPages/movie-detail/movie-detail?movieId={{item.id}}&showst={{item.showst}}'>
+        <view class="flex item swiperH">
+            <view class="item_left">
+                <image src="{{item.img}}"/>
+            </view>
+            <view class="flex_auto item_middle">
+                <view><text class="title">{{item.nm}}</text></view>
+                  <view><text class="left_s">评分：</text><text class="score">{{item.sc}}</text></view>
+                <view><text class="sub_title">{{item.dra}}</text></view>
+                <view><text class="actor">导演：{{item.dir}}</text></view>
+            </view>
+            <view class="item_right">
+                <view><text class="action">购票</text></view>
+            </view>
+        </view>
+      </navigator>
+    </block> 
+  </view>
+  
+</view>

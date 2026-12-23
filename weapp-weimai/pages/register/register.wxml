@@ -1,0 +1,36 @@
+<view class="container">
+        <!-- 用户名输入 -->
+        <view class="form-item">
+            <text>用户名：</text>
+            <input name="name" placeholder="请输入用户名" bindinput="onUsernameInput" />
+        </view>
+        <!-- 密码输入 -->
+        <view class="form-item">
+            <text>密码：</text>
+            <input name="password" placeholder="请输入密码" type="password" bindinput="onPasswordInput" />
+        </view>
+        <!-- 确认密码输入 -->
+        <view class="form-item">
+            <text>确认密码：</text>
+            <input name="confirmPassword" placeholder="请再次输入密码" type="password" bindinput="onConfirmPasswordInput" />
+        </view>
+        <!-- 手机号输入 -->
+        <view class="form-item">
+            <text>手机号：</text>
+            <input name="phone" placeholder="请输入手机号" bindinput="onPhoneInput" />
+        </view>
+        <!-- 性别选择 -->
+        <view class="form-item">
+            <text>性别：</text>
+            <radio-group bindchange="onGenderChange">
+                <label>
+                    <radio value="male" checked="{{gender === 'male'}}"/>男
+                </label>
+                <label>
+                    <radio value="female" checked="{{gender === 'female'}}"/>女
+                </label>
+            </radio-group>
+        </view>
+        <!-- 注册按钮 -->
+        <button bindtap="onRegister">注册</button>
+    </view>

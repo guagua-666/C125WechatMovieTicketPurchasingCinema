@@ -1,0 +1,9 @@
+<view class="login-page">
+  <view class="input-group">
+    <input placeholder="用户名" bindinput="onUsernameInput"/>
+  </view>
+  <view class="input-group">
+    <input placeholder="密码" type="password" bindinput="onPasswordInput"/>
+  </view>
+  <button class="login-button" bindtap="onLogin">登录</button>
+</view>

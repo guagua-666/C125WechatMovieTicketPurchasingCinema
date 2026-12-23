@@ -1,0 +1,13 @@
+<view class='container'>
+  <view class='banner'>
+    <image src='/image/user/youcan.jpg' mode='aspectFill'></image>
+  </view>
+  <view class='phone'>
+  <text>客服电话0416-6668888</text>
+  </view>
+  <view class='section'>
+    <view>
+    <text>微麦-电影购票小程序</text>
+  </view>
+  </view>
+</view>

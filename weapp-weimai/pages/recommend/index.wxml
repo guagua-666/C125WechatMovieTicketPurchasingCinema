@@ -1,0 +1,31 @@
+<!--index.wxml-->
+<import src='../../templates/loadingMore/loadingMore.wxml' />
+<view class="container">
+    <!-- <view class="divLine"></view> -->
+    <view class="content">
+      <block wx:for-items="{{itemsShow}}" wx:key="id">
+        <navigator url='../subPages/movie-detail/movie-detail?movieId={{item.id}}&showst={{item.showst}}'>
+          <view class="flex item swiperH">
+              <view class="item_left">
+                  <image src="{{item.img}}"/>
+              </view>
+              <view class="flex_auto item_middle">
+                  <view><text class="title">{{item.nm}}</text></view>
+                    <view><text class="left_s">评分：</text><text class="score">{{item.sc}}</text></view>
+                  <view><text class="sub_title">{{item.dra}}</text></view>
+                  <view><text class="actor">导演：{{item.dir}}</text></view>
+              </view>
+              <view class="item_right">
+                  <view><text class="action">购票</text></view>
+              </view>
+          </view>
+        </navigator>
+      </block>
+      <view wx:if="{{itemsShow.length>0 && hasMoreHost && currentTab==0}}">
+        <template is="loadingMore" />
+      </view>
+      <view wx:if="{{itemsWait.length>0 && hasMoreWait && currentTab==1}}">
+        <template is="loadingMore" />
+      </view>
+    </view>
+</view>

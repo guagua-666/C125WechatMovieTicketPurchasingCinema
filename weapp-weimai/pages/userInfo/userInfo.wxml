@@ -1,0 +1,26 @@
+<view class="container">
+        <!-- 用户名输入 -->
+        <view class="form-item">
+            <text>用户名：</text>
+            <input name="name" value="{{name}}" placeholder="请输入用户名" disabled="true" />
+        </view>
+        <!-- 手机号输入 -->
+        <view class="form-item">
+            <text>手机号：</text>
+            <input name="phone" value="{{phone}}" placeholder="请输入手机号" bindinput="onPhoneInput" />
+        </view>
+        <!-- 性别选择 -->
+        <view class="form-item">
+            <text>性别：</text>
+            <radio-group bindchange="onGenderChange">
+                <label>
+                    <radio value="male" checked="{{gender === 'male'}}"/>男
+                </label>
+                <label>
+                    <radio value="female" checked="{{gender === 'female'}}"/>女
+                </label>
+            </radio-group>
+        </view>
+        <!-- 按钮 -->
+        <button bindtap="onUpdateUserInfo">修改</button>
+    </view>

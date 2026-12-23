@@ -1,0 +1,59 @@
+<view class='container'>
+  <view class='header'>
+    <image class="avatar" src="{{avatarUrl}}" wx:if="{{!hasUserInfo}}"></image>
+    <image class="avatar" src="{{avatarUrl}}" bindtap="goToUserInfo" wx:else></image>
+    <view wx:if="{{!hasUserInfo}}" class="button-container">
+      <view class="button-container">
+        <button class="login-button" bindtap="goToLogin">登录</button>
+        <button class="register-button" bindtap="goToRegister">注册</button>
+      </view>
+    </view>
+    <view class="username" wx:else>
+      {{username}}
+      <button class="logout-button" bindtap="goToLogout">退出</button>
+    </view>
+  </view>
+  <view>
+    <view class='order'>
+      <view class='title-box'>
+        <view class='title'>我的订单</view>
+        <view class='title-line'></view>
+      </view>
+      <view class='order-list'>
+        <navigator class='order-item' url='../subPages/movie-order/movie-order' hover-class='none'>
+          <image src='../../image/user/order_movie.png'></image>
+          <view>电影</view>
+        </navigator>
+        <navigator class='order-item' url='../subPages/snack-order/snack-order' hover-class='none'>
+          <image src='../../image/user/order_store.png'></image>
+          <view>商品</view>
+        </navigator>
+      </view>
+    </view>
+    <view class='about other-item' wx:if="{{hasUserInfo}}">
+      <navigator url='/pages/wish/wish' hover-class='none'>
+        <text class='iconfont icon-wode'></text> 想看
+      </navigator>
+    </view>
+    <view class='share other-item'>
+      <button open-type='share' class='btn' hover-class='none'>
+        <text class='iconfont icon-fenxiang1'></text> 分享给朋友
+      </button>
+    </view>
+      <view class='about other-item'>
+        <navigator url='../subPages/about-page/about-page' hover-class='none'>
+          <text class='iconfont icon-kefu'></text> 客服
+        </navigator>
+      </view>
+      <view class='about other-item' wx:if="{{hasUserInfo}}">
+        <navigator url='/pages/password/password' hover-class='none'>
+          <text class='iconfont icon-duigou'></text> 修改密码
+        </navigator>
+      </view>
+      <!-- <view class='about other-item'>
+        <navigator url='../subPages/about-page/about-page' hover-class='none'>
+          <text class='iconfont icon-guanyuwomen'></text> 找回密码
+        </navigator>
+      </view> -->
+    </view>
+  </view>
